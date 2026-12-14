@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GK Monogram">
+  <rect width="64" height="64" rx="14" fill="#163750"/>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="none" stroke="#B5844A" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="32" y="41" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="25" font-weight="700" letter-spacing="1" fill="#F8F6F2">GK</text>
+</svg>
