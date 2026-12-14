@@ -206,6 +206,7 @@ export function ContactSection({
                     name="name"
                     type="text"
                     required
+                    maxLength={120}
                     value={form.name}
                     onChange={(event) => setForm({ ...form, name: event.target.value })}
                     placeholder="e.g. Sarah van der Merwe"
@@ -225,6 +226,7 @@ export function ContactSection({
                     name="contact"
                     type="text"
                     required
+                    maxLength={160}
                     value={form.contact}
                     onChange={(event) => setForm({ ...form, contact: event.target.value })}
                     placeholder="e.g. 082 000 0000 or name@company.co.za"
@@ -291,6 +293,7 @@ export function ContactSection({
                   name="details"
                   rows={4}
                   required
+                  maxLength={2000}
                   value={form.details}
                   onChange={(event) => setForm({ ...form, details: event.target.value })}
                   placeholder="Outline the property location, scope of work, or coordination support required..."

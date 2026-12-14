@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gtt.capetown/sitemap.xml
+Sitemap: https://gtt-maintenance.vercel.app/sitemap.xml
