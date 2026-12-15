@@ -101,8 +101,8 @@ export function Hero() {
               <img
                 src={glynisPortrait}
                 alt="Portrait of Glynis Krull, Freelance Maintenance and Special Projects Coordinator in Cape Town"
-                width={960}
-                height={1280}
+                width={768}
+                height={1364}
                 loading="eager"
                 fetchPriority="high"
                 decoding="async"
